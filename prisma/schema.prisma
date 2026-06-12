@@ -1,0 +1,15 @@
+generator client {
+  provider = "prisma-client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Application {
+  id        Int      @id @default(autoincrement())
+  company   String
+  role      String
+  status    String
+  createdAt DateTime @default(now())
+}
